@@ -13,6 +13,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.0.2-F7931E?logo=scikitlearn&logoColor=white)
 ![pulearn](https://img.shields.io/badge/PU%20Learning-pulearn-6A4CE2)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F)](LICENSE)
 
 **Juan David Arce Rentería · Nicolás Ibagón Rivera**  
 Director: Dr. Mauricio Alberto Quimbaya Gómez · Co-director: Chrystian Camilo Sosa Arango
@@ -210,3 +211,7 @@ Arce Rentería, J. D., & Ibagón Rivera, N. (2022). Desarrollo e implementación
 integrativa para la detección de nuevos módulos genéticos y nuevos genes asociados al inicio y
 desarrollo del cáncer colorectal [BSc thesis, Pontificia Universidad Javeriana Cali].
 ```
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The thesis document is © 2022 its authors.
